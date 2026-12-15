@@ -1,0 +1,10 @@
+Debug/
+Release/
+build/
+.vscode/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
